@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Osona Delivery",
+    "slug": "osona-delivery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "na.osona.delivery",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "na.osona.delivery",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Your location helps our rider find your home in Osona Village.",
+        "NSPhotoLibraryUsageDescription": "Choose a screenshot of your eWallet or EFT payment confirmation.",
+        "NSCameraUsageDescription": "Riders photograph the Woermann Brock till receipt for the customer."
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a screenshot of your eWallet or EFT payment confirmation.",
+          "cameraPermission": "Riders photograph the Woermann Brock till receipt for the customer."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Your location helps our rider find your home in Osona Village."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0B6E4F"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE-WITH-EAS-PROJECT-ID"
+      }
+    }
+  }
+}

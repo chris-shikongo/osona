@@ -1,0 +1,10 @@
+{
+  "name": "osona-schema-tests",
+  "private": true,
+  "type": "module",
+  "description": "Runs schema.sql on an in-process Postgres (PGlite) with Supabase auth/storage stubs.",
+  "scripts": {
+    "test": "node workflow.test.mjs ../schema.sql && node security.test.mjs ../schema.sql && node admin.test.mjs ../schema.sql && node rider.test.mjs ../schema.sql && node retention.test.mjs ../schema.sql && node account.test.mjs ../schema.sql"
+  },
+  "devDependencies": { "@electric-sql/pglite": "0.2.17" }
+}
