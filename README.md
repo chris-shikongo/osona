@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Osona Village Delivery App — Phase 1 Build
 
 Grocery ordering and scooter delivery for ~11,000 Osona Village residents, fulfilled from Woermann Brock.
@@ -254,3 +255,6 @@ Nothing technical can go live without these.
 - **Google Play first,** as most residents are likely on Android (one-time US$25 developer fee).
 - **Apple App Store second** (US$99 per year; review takes longer).
 - Before submitting, publish the privacy notice at `PRIVACY_URL`. In-app privacy links and account deletion are built; enter `https://<backend>/account-deletion` as the deletion link in Play Console.
+=======
+# osona
+>>>>>>> c211654dc5578e4291cd785b677af3b4c41c3d47
