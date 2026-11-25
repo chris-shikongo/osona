@@ -8,7 +8,7 @@ const supabase = createClient(
 );
 
 const USER_ID = 'c0219770-222e-4abf-bf15-f8adba98f8a6';
-const PHONE = '+264813187856';
+const PHONE = '+264814303030';
 
 async function updateAdmin() {
   const { data, error } = await supabase.auth.admin.updateUserById(

@@ -40,7 +40,9 @@
         {
           "color": "#0B6E4F"
         }
-      ]
+      ],
+      "expo-asset",
+      "expo-status-bar"
     ],
     "extra": {
       "eas": {
